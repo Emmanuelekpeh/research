@@ -5,15 +5,16 @@ A lightweight job searcher designed to run on Replit. It uses `duckduckgo-search
 ## Setup on Replit
 
 1. Create a new Python Repl.
-2. Upload the files in this folder (`job_search.py`, `requirements.txt`, `replit.nix`) to your Repl.
+2. Clone your GitHub repository or upload the files.
 3. Open the Shell in Replit and install the requirements:
    ```bash
    pip install -r requirements.txt
    ```
-4. Run the script:
+4. Run the Streamlit dashboard:
    ```bash
-   python job_search.py
+   streamlit run app.py
    ```
+   *(Alternatively, run the CLI version with `python job_search.py`)*
 
 ## How it works
 
