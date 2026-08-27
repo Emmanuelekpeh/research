@@ -1,6 +1,6 @@
 import os
 import json
-from duckduckgo_search import DDGS
+from ddgs import DDGS
 from huggingface_hub import hf_hub_download
 from llama_cpp import Llama
 

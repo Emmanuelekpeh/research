@@ -1,3 +1,3 @@
-duckduckgo-search
+ddgs
 huggingface-hub
 llama-cpp-python
